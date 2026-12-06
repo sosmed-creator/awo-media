@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350" font-family="Montserrat, Arial, sans-serif">
+  <rect width="1080" height="1350" fill="#F8F8F8"/>
+  <circle cx="1010" cy="1215" r="210" fill="#F85808" opacity="0.10"/>
+  <rect x="930" y="150" width="96" height="96" rx="16" fill="#182828" opacity="0.08"/>
+  <text x="64" y="96" font-size="30" font-weight="800" letter-spacing="3" fill="#F85808">CERITA USAHA</text>
+  <text x="1016" y="94" font-size="27" font-weight="600" text-anchor="end" fill="#182828">@aguswibisono.official</text>
+  <rect x="64" y="196" width="238" height="60" rx="10" fill="#F85808"/>
+  <text x="92" y="237" font-size="27" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">ARTINYA</text>
+  <text x="64" y="360" font-size="74" font-weight="800" fill="#182828">Bukan berarti</text>
+  <text x="64" y="452" font-size="74" font-weight="800" fill="#182828">jangan pakai AI.</text>
+  <text x="64" y="588" font-size="74" font-weight="800" fill="#182828">Berarti jangan</text>
+  <text x="64" y="680" font-size="74" font-weight="800" fill="#182828">langsung jual.</text>
+  <rect x="64" y="790" width="160" height="12" rx="6" fill="#F85808"/>
+  <text x="1016" y="1254" font-size="26" font-weight="700" text-anchor="end" fill="#182828">2/5</text>
+</svg>

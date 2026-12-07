@@ -3,7 +3,7 @@
         "code":  "AWO1206-C3",
         "title":  "76% pakai AI, 14% dapat untung",
         "slides":  5,
-        "cta":  "HITUNG",
+        "cta":  "AUDIT",
         "platforms":  [
                           "Instagram Feed",
                           "Facebook"
@@ -15,7 +15,8 @@
                       "AWO1206-C3/03.svg",
                       "AWO1206-C3/04.svg",
                       "AWO1206-C3/05.svg",
-                      "AWO1206-C3/caption.txt"
+                      "AWO1206-C3/caption.txt",
+                      "AWO1206-C3/caption-threads.txt"
                   ],
         "runId":  "2026-12-06-am"
     },
@@ -23,19 +24,20 @@
         "code":  "AWO1206-C4",
         "title":  "Kode AI 1,7x lebih banyak bug",
         "slides":  5,
-        "cta":  "AMAN",
+        "cta":  "CEK",
         "platforms":  [
                           "Instagram Feed",
                           "Facebook"
                       ],
-        "scheduleWIB":  "6 Des 2026, 20.45",
+        "scheduleWIB":  "6 Des 2026, 20.00",
         "files":  [
                       "AWO1206-C4/01.svg",
                       "AWO1206-C4/02.svg",
                       "AWO1206-C4/03.svg",
                       "AWO1206-C4/04.svg",
                       "AWO1206-C4/05.svg",
-                      "AWO1206-C4/caption.txt"
+                      "AWO1206-C4/caption.txt",
+                      "AWO1206-C4/caption-threads.txt"
                   ],
         "runId":  "2026-12-06-am"
     }

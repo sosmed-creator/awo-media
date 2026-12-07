@@ -1,0 +1,1 @@
+Kode bantuan AI ~1,7x lebih banyak bug mayor dan 2,7x lebih rawan keamanan. Jangan langsung jual. Cek: paham tiap baris, uji login/pembayaran/data, jangan simpan API key di kode. Komen CEK, saya kirim checklist lengkap. #VibeCoding #AIIndonesia #BelajarAI

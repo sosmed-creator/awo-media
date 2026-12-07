@@ -7,6 +7,6 @@ Tiga cek yang saya selalu lakukan sebelum aplikasi dilihat orang lain:
 2. Uji login, pembayaran, dan data pelanggan satu per satu.
 3. Pastikan tidak ada API key tersimpan di dalam kode.
 
-Komen AMAN, saya kirim checklist lengkapnya.
+Komen CEK, saya kirim checklist lengkapnya.
 
 #VibeCoding #AIIndonesia #BelajarAI #ProdukDigital #CodingAman
